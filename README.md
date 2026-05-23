@@ -101,16 +101,16 @@ http://127.0.0.1:8000/
 ---
 
 ## 📸 Screenshots
+- Home Page
+<img width="1536" height="898" alt="Screenshot 2026-05-23 120344" src="https://github.com/user-attachments/assets/e23ec669-ebaf-4cd3-bf31-ed6e505b51f8" />
 
-![alt text](image.png)
-![alt text](image-1.png)
-
-
-Example:
 
 - Login Page
+<img width="1560" height="908" alt="Screenshot 2026-05-23 120308" src="https://github.com/user-attachments/assets/70c770e7-efe1-420b-a6e5-727e6a96cca5" />
+
+
 - Register Page
-- Home Page
+<img width="1520" height="914" alt="Screenshot 2026-05-23 120244" src="https://github.com/user-attachments/assets/817c47fa-3d8f-429c-abd3-32e807b66181" />
 
 ---
 
